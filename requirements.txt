@@ -1,0 +1,9 @@
+PySide6
+pypdf
+rapidfuzz
+pdf2image
+pytesseract
+Pillow
+reportlab
+requests
+pyinstaller-hooks-contrib

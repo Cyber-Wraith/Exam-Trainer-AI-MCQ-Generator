@@ -1,0 +1,15 @@
+# Ignore build output
+build/
+dist/
+__pycache__/
+*.pyc
+
+# Ignore PyInstaller files not needed
+*.spec
+
+# Ignore user configs (contains API key if saved)
+%APPDATA%/ExamTrainer/
+config.json
+
+# Ignore logs
+*.log
